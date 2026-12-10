@@ -1,0 +1,9 @@
+{
+  "uid": "1d002e001151333233343437000000000000",
+  "name": "Ретрик Стенд",
+  "vehicleType": "copter",
+  "sitl": false,
+  "firmware": "ardupilot",
+  "lastSnapshotAt": 1796923043264,
+  "paramCount": 1066
+}
