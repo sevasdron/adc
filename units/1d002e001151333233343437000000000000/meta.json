@@ -4,8 +4,8 @@
   "vehicleType": "copter",
   "sitl": false,
   "firmware": "ardupilot",
-  "lastSnapshotAt": 1797018200343,
-  "paramCount": 1275,
+  "lastSnapshotAt": 1797020748114,
+  "paramCount": 1283,
   "aliases": [
     "43003b001651323530373838000000000000"
   ]
