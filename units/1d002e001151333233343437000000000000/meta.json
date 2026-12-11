@@ -5,5 +5,8 @@
   "sitl": false,
   "firmware": "ardupilot",
   "lastSnapshotAt": 1796923267587,
-  "paramCount": 1066
+  "paramCount": 1066,
+  "aliases": [
+    "43003b001651323530373838000000000000"
+  ]
 }
