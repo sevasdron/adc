@@ -1,0 +1,9 @@
+{
+  "uid": "41002c001751313137343339000000000000",
+  "name": "MatekH743",
+  "vehicleType": "copter",
+  "sitl": false,
+  "firmware": "ardupilot",
+  "lastSnapshotAt": 1797592722490,
+  "paramCount": 1009
+}
